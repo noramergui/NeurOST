@@ -1,13 +1,12 @@
-# Présentation encadrants : paires nadir → KaRIn
+# Présentations et doc de cours
 
-- `make_figures.py <dossier_sortie>` : régénère les figures depuis le notebook 02 (à lancer depuis la racine du projet).
-- `build_deck.js` : construit `NeurOST_paires_nadir_KaRIn.pptx` (pptxgenjs).
+| quoi | en ligne (version à jour) | copie locale |
+|---|---|---|
+| Présentation « Fine-tuning de NeurOST sur SWOT · point encadrants » | https://claude.ai/artifact/AdNkE6k6RrdusD5DYqiK8V | se télécharge en .pptx ou PDF depuis la page |
+| Doc de cours « Comprendre le fine-tuning de NeurOST sur SWOT » | https://claude.ai/artifact/L1zd2qApYt2NAG6qiBF2ka | `Comprendre_le_fine-tuning_de_NeurOST_sur_SWOT.pdf` (export du 27/11/2026, onglet Cours) |
 
-    python3 my_work/presentations/make_figures.py my_work/presentations/figures
-    NODE_PATH=my_work/presentations/node_modules node my_work/presentations/build_deck.js
+La version en ligne fait foi : la copie PDF est un instantané, à réexporter après chaque modification importante.
 
-# Deck 2 : fine-tuning (notebook 03)
-
-Dans `entrainement/`. Les courbes sont lues dans `entrainement/runs/*.txt` (copie de la sortie de la cellule d'entraînement), les figures sont extraites des sorties du notebook.
-
-    NODE_PATH=my_work/presentations/node_modules node my_work/presentations/entrainement/build_deck_entrainement.js
+- `archive/` : les deux anciens decks PowerPoint (voir son README).
+- Les figures sont dans `my_work/figures/` (rangées par thème) et sont produites par les notebooks
+  `my_work/notebooks/figures_fine_tuning.ipynb` et `figures_analyses.ipynb`.

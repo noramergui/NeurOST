@@ -1,0 +1,31 @@
+2323 passages, 4 feuilles, partition emprise (-39.4, -17.6, 22.23, 39.7)
+0 / 2323 passages -> 2 exemples
+100 / 2323 passages -> 106 exemples
+200 / 2323 passages -> 206 exemples
+300 / 2323 passages -> 310 exemples
+400 / 2323 passages -> 408 exemples
+500 / 2323 passages -> 526 exemples
+600 / 2323 passages -> 637 exemples
+700 / 2323 passages -> 744 exemples
+800 / 2323 passages -> 847 exemples
+900 / 2323 passages -> 954 exemples
+1000 / 2323 passages -> 1052 exemples
+1100 / 2323 passages -> 1160 exemples
+1200 / 2323 passages -> 1270 exemples
+1300 / 2323 passages -> 1379 exemples
+1400 / 2323 passages -> 1485 exemples
+1500 / 2323 passages -> 1584 exemples
+1600 / 2323 passages -> 1696 exemples
+1700 / 2323 passages -> 1800 exemples
+1800 / 2323 passages -> 1907 exemples
+1900 / 2323 passages -> 2015 exemples
+2000 / 2323 passages -> 2124 exemples
+2100 / 2323 passages -> 2232 exemples
+2200 / 2323 passages -> 2345 exemples
+2300 / 2323 passages -> 2447 exemples
+FINI : 2467 exemples, cible max 2127 points
+jeu
+test     369
+train    921
+trou     547
+val      183

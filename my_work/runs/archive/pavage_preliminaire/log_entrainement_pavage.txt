@@ -1,0 +1,9 @@
+pavage       : train 1603 ex. (946 passages), test 630 ex. (369 passages)
+44 feuilles  : train 10360 ex. (676 passages), test 4048 ex. (264 passages)
+TEST origine                  : {'pavage': np.float64(9.43), '44 feuilles': np.float64(10.22)}
+TEST fine-tuné 44 feuilles    : {'pavage': np.float64(8.67), '44 feuilles': np.float64(9.3)}
+val pavage avant fine-tuning : 9.80 cm
+graine 0 : meilleure val 8.90 cm | TEST fine-tuné pavage : {'pavage': np.float64(8.57), '44 feuilles': np.float64(9.26)} (115 s)
+graine 1 : meilleure val 8.90 cm | TEST fine-tuné pavage : {'pavage': np.float64(8.58), '44 feuilles': np.float64(9.31)} (115 s)
+graine 2 : meilleure val 8.90 cm | TEST fine-tuné pavage : {'pavage': np.float64(8.57), '44 feuilles': np.float64(9.28)} (115 s)
+FINI

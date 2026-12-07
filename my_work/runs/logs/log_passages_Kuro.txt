@@ -1,0 +1,25 @@
+18959 fichiers ; boîte : (140.26, 151.54, 30.75, 39.65)
+0 / 18959 -> 0 passages
+1000 / 18959 -> 42 passages
+2000 / 18959 -> 83 passages
+3000 / 18959 -> 120 passages
+4000 / 18959 -> 163 passages
+5000 / 18959 -> 205 passages
+6000 / 18959 -> 247 passages
+7000 / 18959 -> 289 passages
+8000 / 18959 -> 330 passages
+9000 / 18959 -> 367 passages
+10000 / 18959 -> 411 passages
+11000 / 18959 -> 450 passages
+12000 / 18959 -> 495 passages
+13000 / 18959 -> 532 passages
+14000 / 18959 -> 574 passages
+ERREUR /data1/data/obs/level3/SWOT/V-3/SWOT_L3_LR_SSH_Expert_027_086_20250116T175851_20250116T185018_v3.0.nc "No variable named 'i_num_line'. Variables on the dataset include ['time', 'calibration', 'cross_t
+ERREUR /data1/data/obs/level3/SWOT/V-3/SWOT_L3_LR_SSH_Expert_027_114_20250117T175923_20250117T185049_v3.0.nc "No variable named 'i_num_line'. Variables on the dataset include ['time', 'calibration', 'cross_t
+ERREUR /data1/data/obs/level3/SWOT/V-3/SWOT_L3_LR_SSH_Expert_027_142_20250118T175954_20250118T185120_v3.0.nc "No variable named 'i_num_line'. Variables on the dataset include ['time', 'calibration', 'cross_t
+15000 / 18959 -> 611 passages
+16000 / 18959 -> 656 passages
+17000 / 18959 -> 694 passages
+18000 / 18959 -> 735 passages
+ERREUR /data1/data/obs/level3/SWOT/V-3/SWOT_L3_LR_SSH_Expert_033_226_20250526T223155_20250526T232321_v3.0.nc "No variable named 'i_num_line'. Variables on the dataset include ['time', 'calibration', 'cross_t
+FINI : 774 passages, 4 erreurs -> my_work/donnees/passages_Kuro.csv

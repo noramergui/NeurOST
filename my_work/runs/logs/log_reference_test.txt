@@ -1,0 +1,14 @@
+=== début Mon Nov 30 03:38:42 PM CET 2026 | GPU 1
+=== prédiction NeurOST_SSH-SST_GS_swon_s6lr_test 20240110-20240220 Mon Nov 30 03:38:42 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_GS_swon_s6lr_test 20240110 : 42 cartes en tout Mon Nov 30 03:42:28 PM CET 2026
+=== prédiction NeurOST_SSH-SST_GS_swon_s6lr_test 20240828-20241008 Mon Nov 30 03:42:28 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_GS_swon_s6lr_test 20240828 : 84 cartes en tout Mon Nov 30 03:46:19 PM CET 2026
+=== prédiction NeurOST_SSH-SST_GS_swon_s6lr_test 20250416-20250527 Mon Nov 30 03:46:19 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_GS_swon_s6lr_test 20250416 : 126 cartes en tout Mon Nov 30 03:50:26 PM CET 2026
+=== prédiction NeurOST_SSH-SST_Azo_swon_s6lr_test 20240110-20240220 Mon Nov 30 03:50:26 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_Azo_swon_s6lr_test 20240110 : 42 cartes en tout Mon Nov 30 03:55:22 PM CET 2026
+=== prédiction NeurOST_SSH-SST_Azo_swon_s6lr_test 20240828-20241008 Mon Nov 30 03:55:22 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_Azo_swon_s6lr_test 20240828 : 84 cartes en tout Mon Nov 30 04:00:15 PM CET 2026
+=== prédiction NeurOST_SSH-SST_Azo_swon_s6lr_test 20250416-20250527 Mon Nov 30 04:00:15 PM CET 2026
+=== fusion finie NeurOST_SSH-SST_Azo_swon_s6lr_test 20250416 : 126 cartes en tout Mon Nov 30 04:05:17 PM CET 2026
+FINI Mon Nov 30 04:05:17 PM CET 2026

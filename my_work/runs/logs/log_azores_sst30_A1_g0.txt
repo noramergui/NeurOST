@@ -1,0 +1,2 @@
+A1 départ {'val': np.float64(2.7577808240026602), 'test': np.float64(2.660433557531326)} 921 44 92
+A1_g0 val 2.291 au pas 2400 | test 2.155 cm (195 s) FINI

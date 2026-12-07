@@ -5,7 +5,7 @@ sys.path += ["my_work/scripts", ".", "src"]
 from dataset_swot import SwotNadirKarinDataset
 from src.pytorch_losses import torch_tracked_mse_interp, interpolate_values
 from torch.utils.data import DataLoader
-kw = dict(npz_path="my_work/notebooks/exemples_GS_feuille23.npz", csv_path="my_work/notebooks/exemples_GS_feuille23.csv")
+kw = dict(npz_path="my_work/donnees/exemples_GS_feuille23.npz", csv_path="my_work/donnees/exemples_GS_feuille23.csv")
 for j in ["train", "val", "test"]:
     print(j, len(SwotNadirKarinDataset(jeu=j, **kw)))
 ds = SwotNadirKarinDataset(jeu="train", **kw)

@@ -1,0 +1,177 @@
+modele,feuille,n_exemples,rmse_cm
+"SSH seule, NeurOST d'origine",0,91,5.705671804900115
+"SSH seule, NeurOST d'origine",1,88,5.599126720026022
+"SSH seule, NeurOST d'origine",2,86,5.171021799074197
+"SSH seule, NeurOST d'origine",3,86,4.780011472719448
+"SSH seule, NeurOST d'origine",4,90,4.651713213991364
+"SSH seule, NeurOST d'origine",5,91,4.513528835682008
+"SSH seule, NeurOST d'origine",6,91,9.406622745045846
+"SSH seule, NeurOST d'origine",7,91,9.001301159416586
+"SSH seule, NeurOST d'origine",8,91,8.478788529011508
+"SSH seule, NeurOST d'origine",9,90,7.509069039835208
+"SSH seule, NeurOST d'origine",10,91,6.353807301336331
+"SSH seule, NeurOST d'origine",11,90,6.051709238553879
+"SSH seule, NeurOST d'origine",12,91,5.7118162976436295
+"SSH seule, NeurOST d'origine",13,93,12.502548691685051
+"SSH seule, NeurOST d'origine",14,95,12.432351530955005
+"SSH seule, NeurOST d'origine",15,91,12.096465836158867
+"SSH seule, NeurOST d'origine",16,91,11.54900189209904
+"SSH seule, NeurOST d'origine",17,96,10.051688364585786
+"SSH seule, NeurOST d'origine",18,96,9.444654134080388
+"SSH seule, NeurOST d'origine",19,91,8.393572329298612
+"SSH seule, NeurOST d'origine",20,93,12.461400315105061
+"SSH seule, NeurOST d'origine",21,95,12.617235665165843
+"SSH seule, NeurOST d'origine",22,93,13.017635858144425
+"SSH seule, NeurOST d'origine",23,96,12.515250497857021
+"SSH seule, NeurOST d'origine",24,99,12.109169626178607
+"SSH seule, NeurOST d'origine",25,98,11.976697463929328
+"SSH seule, NeurOST d'origine",26,97,11.354069573983871
+"SSH seule, NeurOST d'origine",27,96,12.402001330703635
+"SSH seule, NeurOST d'origine",28,96,12.574749438320355
+"SSH seule, NeurOST d'origine",29,97,12.50253868766251
+"SSH seule, NeurOST d'origine",30,101,12.064480370353495
+"SSH seule, NeurOST d'origine",31,97,11.962735370731888
+"SSH seule, NeurOST d'origine",32,97,11.89196947060619
+"SSH seule, NeurOST d'origine",33,81,11.282225984479068
+"SSH seule, NeurOST d'origine",34,101,11.838998319121853
+"SSH seule, NeurOST d'origine",35,95,12.076214128350191
+"SSH seule, NeurOST d'origine",36,103,11.647634816640347
+"SSH seule, NeurOST d'origine",37,103,11.183132023308065
+"SSH seule, NeurOST d'origine",38,103,11.11906418866563
+"SSH seule, NeurOST d'origine",39,11,7.496223219258591
+"SSH seule, NeurOST d'origine",40,70,7.684656154485646
+"SSH seule, NeurOST d'origine",41,94,7.607634791681044
+"SSH seule, NeurOST d'origine",42,108,8.391795534815016
+"SSH seule, NeurOST d'origine",43,104,8.537876695490688
+"SSH seule, fine-tuné 44 feuilles",0,91,5.018456575806212
+"SSH seule, fine-tuné 44 feuilles",1,88,4.9099048647858075
+"SSH seule, fine-tuné 44 feuilles",2,86,4.580905077358428
+"SSH seule, fine-tuné 44 feuilles",3,86,4.334600991992011
+"SSH seule, fine-tuné 44 feuilles",4,90,4.1859432478016325
+"SSH seule, fine-tuné 44 feuilles",5,91,3.9857080688961144
+"SSH seule, fine-tuné 44 feuilles",6,91,8.0328797585438
+"SSH seule, fine-tuné 44 feuilles",7,91,7.90229987653345
+"SSH seule, fine-tuné 44 feuilles",8,91,7.726877136109037
+"SSH seule, fine-tuné 44 feuilles",9,90,6.802619538716184
+"SSH seule, fine-tuné 44 feuilles",10,91,5.811517642184528
+"SSH seule, fine-tuné 44 feuilles",11,90,5.493413346850487
+"SSH seule, fine-tuné 44 feuilles",12,91,5.179140385085537
+"SSH seule, fine-tuné 44 feuilles",13,93,10.769686071194654
+"SSH seule, fine-tuné 44 feuilles",14,95,10.867807148232503
+"SSH seule, fine-tuné 44 feuilles",15,91,10.776752281392474
+"SSH seule, fine-tuné 44 feuilles",16,91,10.206217426871639
+"SSH seule, fine-tuné 44 feuilles",17,96,9.14040472454513
+"SSH seule, fine-tuné 44 feuilles",18,96,8.477950853350993
+"SSH seule, fine-tuné 44 feuilles",19,91,7.327889874835583
+"SSH seule, fine-tuné 44 feuilles",20,93,10.906243458822615
+"SSH seule, fine-tuné 44 feuilles",21,95,11.406422190532593
+"SSH seule, fine-tuné 44 feuilles",22,93,12.122177767536309
+"SSH seule, fine-tuné 44 feuilles",23,96,11.78744591115432
+"SSH seule, fine-tuné 44 feuilles",24,99,11.319101443999779
+"SSH seule, fine-tuné 44 feuilles",25,98,11.217542999082895
+"SSH seule, fine-tuné 44 feuilles",26,97,10.39258045302856
+"SSH seule, fine-tuné 44 feuilles",27,96,10.71455199049285
+"SSH seule, fine-tuné 44 feuilles",28,96,11.333428894573563
+"SSH seule, fine-tuné 44 feuilles",29,97,11.70547581270175
+"SSH seule, fine-tuné 44 feuilles",30,101,11.209823854121824
+"SSH seule, fine-tuné 44 feuilles",31,97,11.26259239345858
+"SSH seule, fine-tuné 44 feuilles",32,97,11.057363070232533
+"SSH seule, fine-tuné 44 feuilles",33,81,10.109853593408838
+"SSH seule, fine-tuné 44 feuilles",34,101,10.91887130620026
+"SSH seule, fine-tuné 44 feuilles",35,95,11.255407224426964
+"SSH seule, fine-tuné 44 feuilles",36,103,10.773160689579909
+"SSH seule, fine-tuné 44 feuilles",37,103,10.648564518803465
+"SSH seule, fine-tuné 44 feuilles",38,103,10.128717143268753
+"SSH seule, fine-tuné 44 feuilles",39,11,7.844095991502279
+"SSH seule, fine-tuné 44 feuilles",40,70,7.0383630382934586
+"SSH seule, fine-tuné 44 feuilles",41,94,6.773479905548348
+"SSH seule, fine-tuné 44 feuilles",42,108,7.633240601264172
+"SSH seule, fine-tuné 44 feuilles",43,104,8.123666720826675
+"SSH + SST j15, NeurOST d'origine",0,91,5.713781926061791
+"SSH + SST j15, NeurOST d'origine",1,88,5.707336294477192
+"SSH + SST j15, NeurOST d'origine",2,86,5.194751176231848
+"SSH + SST j15, NeurOST d'origine",3,86,4.804895571886509
+"SSH + SST j15, NeurOST d'origine",4,90,4.618175816707485
+"SSH + SST j15, NeurOST d'origine",5,91,4.516971792320232
+"SSH + SST j15, NeurOST d'origine",6,91,10.333806604270825
+"SSH + SST j15, NeurOST d'origine",7,91,10.40164619008748
+"SSH + SST j15, NeurOST d'origine",8,91,9.534526796287263
+"SSH + SST j15, NeurOST d'origine",9,90,8.017946622253646
+"SSH + SST j15, NeurOST d'origine",10,91,6.485938085920182
+"SSH + SST j15, NeurOST d'origine",11,90,6.31796636519284
+"SSH + SST j15, NeurOST d'origine",12,91,6.146243596611625
+"SSH + SST j15, NeurOST d'origine",13,93,15.043655768288923
+"SSH + SST j15, NeurOST d'origine",14,95,16.068436290453615
+"SSH + SST j15, NeurOST d'origine",15,91,15.722811153113025
+"SSH + SST j15, NeurOST d'origine",16,91,14.333684433886768
+"SSH + SST j15, NeurOST d'origine",17,96,11.775571880925876
+"SSH + SST j15, NeurOST d'origine",18,96,10.488264568236607
+"SSH + SST j15, NeurOST d'origine",19,91,9.468772735478575
+"SSH + SST j15, NeurOST d'origine",20,93,16.275820571755716
+"SSH + SST j15, NeurOST d'origine",21,95,17.773276288832005
+"SSH + SST j15, NeurOST d'origine",22,93,17.79116574595327
+"SSH + SST j15, NeurOST d'origine",23,96,16.391569286366103
+"SSH + SST j15, NeurOST d'origine",24,99,14.806080908606983
+"SSH + SST j15, NeurOST d'origine",25,98,13.999785975368354
+"SSH + SST j15, NeurOST d'origine",26,97,13.191113929332484
+"SSH + SST j15, NeurOST d'origine",27,96,16.036549218876196
+"SSH + SST j15, NeurOST d'origine",28,96,16.81528300828242
+"SSH + SST j15, NeurOST d'origine",29,97,16.869158963372104
+"SSH + SST j15, NeurOST d'origine",30,101,15.749559129025432
+"SSH + SST j15, NeurOST d'origine",31,97,15.092535359805645
+"SSH + SST j15, NeurOST d'origine",32,97,14.43501098382007
+"SSH + SST j15, NeurOST d'origine",33,81,13.550140792372906
+"SSH + SST j15, NeurOST d'origine",34,101,14.055285589741922
+"SSH + SST j15, NeurOST d'origine",35,95,14.45414352213905
+"SSH + SST j15, NeurOST d'origine",36,103,12.897532418201916
+"SSH + SST j15, NeurOST d'origine",37,103,12.610661565381417
+"SSH + SST j15, NeurOST d'origine",38,103,12.396401048961149
+"SSH + SST j15, NeurOST d'origine",39,11,7.62771497910072
+"SSH + SST j15, NeurOST d'origine",40,70,7.844327494391825
+"SSH + SST j15, NeurOST d'origine",41,94,8.037873308841217
+"SSH + SST j15, NeurOST d'origine",42,108,8.936229951293962
+"SSH + SST j15, NeurOST d'origine",43,104,9.169744664172283
+"SSH + SST j15, fine-tuné",0,91,4.222693912515284
+"SSH + SST j15, fine-tuné",1,88,4.140065646600463
+"SSH + SST j15, fine-tuné",2,86,3.9555908358065017
+"SSH + SST j15, fine-tuné",3,86,3.7645987530334093
+"SSH + SST j15, fine-tuné",4,90,3.7113134135082597
+"SSH + SST j15, fine-tuné",5,91,3.666287211658118
+"SSH + SST j15, fine-tuné",6,91,6.1580564639222475
+"SSH + SST j15, fine-tuné",7,91,6.157494684526985
+"SSH + SST j15, fine-tuné",8,91,5.8956503061478545
+"SSH + SST j15, fine-tuné",9,90,5.450516150051623
+"SSH + SST j15, fine-tuné",10,91,4.919733515449442
+"SSH + SST j15, fine-tuné",11,90,4.829876411591841
+"SSH + SST j15, fine-tuné",12,91,4.78574126851481
+"SSH + SST j15, fine-tuné",13,93,7.535135691196594
+"SSH + SST j15, fine-tuné",14,95,7.652910131677778
+"SSH + SST j15, fine-tuné",15,91,7.431664583925227
+"SSH + SST j15, fine-tuné",16,91,6.909014748848783
+"SSH + SST j15, fine-tuné",17,96,6.556625583444118
+"SSH + SST j15, fine-tuné",18,96,6.220412818365617
+"SSH + SST j15, fine-tuné",19,91,5.7746412687809565
+"SSH + SST j15, fine-tuné",20,93,7.4380351522554475
+"SSH + SST j15, fine-tuné",21,95,7.85458228903706
+"SSH + SST j15, fine-tuné",22,93,8.03631344939328
+"SSH + SST j15, fine-tuné",23,96,7.720804582150529
+"SSH + SST j15, fine-tuné",24,99,7.6931636543292425
+"SSH + SST j15, fine-tuné",25,98,7.436908959189684
+"SSH + SST j15, fine-tuné",26,97,6.961877719650178
+"SSH + SST j15, fine-tuné",27,96,7.236018073266321
+"SSH + SST j15, fine-tuné",28,96,7.628887424337144
+"SSH + SST j15, fine-tuné",29,97,7.6053486347431765
+"SSH + SST j15, fine-tuné",30,101,7.311153298479378
+"SSH + SST j15, fine-tuné",31,97,7.443777760385423
+"SSH + SST j15, fine-tuné",32,97,7.401850270524313
+"SSH + SST j15, fine-tuné",33,81,7.084783957475172
+"SSH + SST j15, fine-tuné",34,101,7.343042862819116
+"SSH + SST j15, fine-tuné",35,95,7.0407986564747045
+"SSH + SST j15, fine-tuné",36,103,6.923440766282341
+"SSH + SST j15, fine-tuné",37,103,6.806819395846136
+"SSH + SST j15, fine-tuné",38,103,6.603804226293508
+"SSH + SST j15, fine-tuné",39,11,7.514085218558947
+"SSH + SST j15, fine-tuné",40,70,5.937141055485391
+"SSH + SST j15, fine-tuné",41,94,5.365144212197887
+"SSH + SST j15, fine-tuné",42,108,5.66518654220157
+"SSH + SST j15, fine-tuné",43,104,6.016079789127748

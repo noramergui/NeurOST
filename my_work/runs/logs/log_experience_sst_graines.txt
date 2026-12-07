@@ -1,0 +1,9 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/nora/projects/NeurOST/my_work/scripts/dataset_swot.py:64: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  jours = pd.to_datetime(meta["t_debut"]).dt.normalize().values.astype("datetime64[D]")
+A graine 1 | meilleure val 6.63 cm au pas 2100, test 6.78 cm (125 s)
+A graine 2 | meilleure val 6.64 cm au pas 2300, test 6.80 cm (250 s)
+B graine 1 | meilleure val 6.76 cm au pas 2100, test 6.81 cm (366 s)
+B graine 2 | meilleure val 6.78 cm au pas 1900, test 6.81 cm (481 s)
+FINI

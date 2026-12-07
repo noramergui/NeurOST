@@ -1,0 +1,4 @@
+=== 1. exemples Fri Nov 27 05:22:03 PM CET 2026
+=== 2. SST Fri Nov 27 05:23:04 PM CET 2026
+=== 3. fine-tuning Fri Nov 27 05:24:22 PM CET 2026
+GPU choisi : 1

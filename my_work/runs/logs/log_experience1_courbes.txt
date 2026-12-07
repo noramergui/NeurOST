@@ -1,0 +1,9 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+A base graine 0 | meilleure val 12.02 cm au pas  400, loss train fin 0.9775 (82 s)
+A base graine 1 | meilleure val 12.07 cm au pas  300, loss train fin 1.0173 (163 s)
+A base graine 2 | meilleure val 12.03 cm au pas  300, loss train fin 0.9958 (244 s)
+B base graine 0 | meilleure val 12.02 cm au pas  400, loss train fin 0.7702 (318 s)
+B base graine 1 | meilleure val 12.03 cm au pas  800, loss train fin 0.7413 (392 s)
+B base graine 2 | meilleure val 12.01 cm au pas  500, loss train fin 0.8373 (467 s)
+FINI

@@ -1,0 +1,21 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/nora/projects/NeurOST/my_work/scripts/dataset_swot.py:64: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  jours = pd.to_datetime(meta["t_debut"]).dt.normalize().values.astype("datetime64[D]")
+ssh_sst d'origine : val 9.25 test 9.28 cm | {'train_A': 250, 'train_B': 1603, 'val': 52, 'test': 96}
+ssh_sst A graine 0 | meilleure val 6.65 cm au pas 2900, test 6.75 cm (128 s)
+ssh_sst A graine 1 | meilleure val 6.63 cm au pas 2100, test 6.78 cm (256 s)
+ssh_sst A graine 2 | meilleure val 6.64 cm au pas 2300, test 6.80 cm (385 s)
+ssh_sst B graine 0 | meilleure val 6.76 cm au pas 1900, test 6.78 cm (504 s)
+ssh_sst B graine 1 | meilleure val 6.76 cm au pas 2100, test 6.81 cm (623 s)
+ssh_sst B graine 2 | meilleure val 6.78 cm au pas 1900, test 6.81 cm (742 s)
+/home/nora/projects/NeurOST/my_work/scripts/dataset_swot.py:64: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  jours = pd.to_datetime(meta["t_debut"]).dt.normalize().values.astype("datetime64[D]")
+ssh d'origine : val 13.24 test 12.52 cm | {'train_A': 250, 'train_B': 1603, 'val': 52, 'test': 96}
+ssh     A graine 0 | meilleure val 12.02 cm au pas  400, test 11.74 cm (835 s)
+ssh     A graine 1 | meilleure val 12.07 cm au pas  300, test 11.69 cm (926 s)
+ssh     A graine 2 | meilleure val 12.03 cm au pas  300, test 11.71 cm (1018 s)
+ssh     B graine 0 | meilleure val 12.02 cm au pas  400, test 11.65 cm (1099 s)
+ssh     B graine 1 | meilleure val 12.03 cm au pas  800, test 11.70 cm (1187 s)
+ssh     B graine 2 | meilleure val 12.01 cm au pas 1400, test 11.63 cm (1310 s)
+FINI

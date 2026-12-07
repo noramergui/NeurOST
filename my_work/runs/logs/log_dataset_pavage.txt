@@ -1,0 +1,34 @@
+2619 passages, 8 feuilles, partition emprise (-83.59, -36.41, 28.71, 46.19)
+0 / 2619 passages -> 0 exemples
+100 / 2619 passages -> 189 exemples
+200 / 2619 passages -> 367 exemples
+300 / 2619 passages -> 546 exemples
+400 / 2619 passages -> 730 exemples
+500 / 2619 passages -> 912 exemples
+600 / 2619 passages -> 1085 exemples
+700 / 2619 passages -> 1277 exemples
+800 / 2619 passages -> 1449 exemples
+900 / 2619 passages -> 1637 exemples
+1000 / 2619 passages -> 1813 exemples
+1100 / 2619 passages -> 1998 exemples
+1200 / 2619 passages -> 2180 exemples
+1300 / 2619 passages -> 2360 exemples
+1400 / 2619 passages -> 2544 exemples
+1500 / 2619 passages -> 2725 exemples
+1600 / 2619 passages -> 2908 exemples
+1700 / 2619 passages -> 3082 exemples
+1800 / 2619 passages -> 3271 exemples
+1900 / 2619 passages -> 3450 exemples
+2000 / 2619 passages -> 3630 exemples
+2100 / 2619 passages -> 3812 exemples
+2200 / 2619 passages -> 3990 exemples
+2300 / 2619 passages -> 4174 exemples
+2400 / 2619 passages -> 4351 exemples
+2500 / 2619 passages -> 4541 exemples
+2600 / 2619 passages -> 4723 exemples
+FINI : 4754 exemples, cible max 2154 points
+jeu
+test      630
+train    1603
+trou      930
+val       320

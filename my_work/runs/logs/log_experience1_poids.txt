@@ -1,0 +1,5 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+A base graine 0 | meilleure val 12.02 test 11.74 cm
+B base graine 0 | meilleure val 12.02 test 11.65 cm
+FINI

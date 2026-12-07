@@ -1,0 +1,14 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/nora/projects/NeurOST/my_work/scripts/dataset_swot.py:64: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  jours = pd.to_datetime(meta["t_debut"]).dt.normalize().values.astype("datetime64[D]")
+B SST  10% (95 passages, 161 ex.) graine 0 | val 9.79 test 9.45 cm (225 s)
+B SST  10% (95 passages, 161 ex.) graine 1 | val 9.75 test 9.54 cm (451 s)
+B SST  10% (95 passages, 161 ex.) graine 2 | val 9.70 test 9.37 cm (678 s)
+B SST  25% (236 passages, 394 ex.) graine 0 | val 9.13 test 8.80 cm (895 s)
+B SST  25% (236 passages, 394 ex.) graine 1 | val 9.20 test 9.10 cm (1113 s)
+B SST  25% (236 passages, 394 ex.) graine 2 | val 9.14 test 9.06 cm (1331 s)
+B SST  50% (473 passages, 795 ex.) graine 0 | val 8.96 test 8.70 cm (1544 s)
+B SST  50% (473 passages, 795 ex.) graine 1 | val 8.98 test 8.87 cm (1761 s)
+B SST  50% (473 passages, 795 ex.) graine 2 | val 8.92 test 8.63 cm (1978 s)
+FINI

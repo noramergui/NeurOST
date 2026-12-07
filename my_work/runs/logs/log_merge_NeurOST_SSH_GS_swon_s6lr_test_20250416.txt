@@ -1,0 +1,126 @@
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+Mapping 2025-04-20
+Mapping 2025-04-28
+Mapping 2025-05-06
+Mapping 2025-05-14
+Mapping 2025-05-22
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+Mapping 2025-04-22
+Mapping 2025-04-30
+Mapping 2025-05-08
+Mapping 2025-05-16
+Mapping 2025-05-24
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+Mapping 2025-04-19
+Mapping 2025-04-27
+Mapping 2025-05-05
+Mapping 2025-05-13
+Mapping 2025-05-21
+Mapping 2025-04-21
+Mapping 2025-04-29
+Mapping 2025-05-07
+Mapping 2025-05-15
+Mapping 2025-05-23
+Mapping 2025-04-18
+Mapping 2025-04-26
+Mapping 2025-05-04
+Mapping 2025-05-12
+Mapping 2025-05-20
+Mapping 2025-04-23
+Mapping 2025-05-01
+Mapping 2025-05-09
+Mapping 2025-05-17
+Mapping 2025-05-25
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+/home/nora/projects/NeurOST/src/merging.py:264: RuntimeWarning: invalid value encountered in divide
+  return pred_sum/np.expand_dims(kernel_sum,axis=-1), mx, my
+Mapping 2025-04-17
+Mapping 2025-04-25
+Mapping 2025-05-03
+Mapping 2025-05-11
+Mapping 2025-05-19
+Mapping 2025-05-27
+Mapping 2025-04-16
+Mapping 2025-04-24
+Mapping 2025-05-02
+Mapping 2025-05-10
+Mapping 2025-05-18
+Mapping 2025-05-26

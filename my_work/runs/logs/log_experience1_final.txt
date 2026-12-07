@@ -1,0 +1,14 @@
+test feuille 23 avant fine-tuning : 12.52 cm
+entraîné sur A, réglage de A (base (lr 3e-5, batch 4)) graine 0 | val 12.02 test 11.74 cm (79 s)
+entraîné sur A, réglage de A (base (lr 3e-5, batch 4)) graine 1 | val 12.07 test 11.69 cm (159 s)
+entraîné sur A, réglage de A (base (lr 3e-5, batch 4)) graine 2 | val 12.03 test 11.71 cm (239 s)
+entraîné sur A, réglage de B (lr 1e-4) graine 0 | val 12.03 test 12.28 cm (320 s)
+entraîné sur A, réglage de B (lr 1e-4) graine 1 | val 12.00 test 11.67 cm (397 s)
+entraîné sur A, réglage de B (lr 1e-4) graine 2 | val 12.11 test 11.70 cm (475 s)
+entraîné sur B, réglage de A (base (lr 3e-5, batch 4)) graine 0 | val 12.02 test 11.65 cm (548 s)
+entraîné sur B, réglage de A (base (lr 3e-5, batch 4)) graine 1 | val 12.03 test 11.70 cm (621 s)
+entraîné sur B, réglage de A (base (lr 3e-5, batch 4)) graine 2 | val 12.02 test 11.62 cm (693 s)
+entraîné sur B, réglage de B (lr 1e-4) graine 0 | val 11.98 test 11.61 cm (767 s)
+entraîné sur B, réglage de B (lr 1e-4) graine 1 | val 12.00 test 11.69 cm (840 s)
+entraîné sur B, réglage de B (lr 1e-4) graine 2 | val 11.99 test 11.67 cm (912 s)
+FINI

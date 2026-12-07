@@ -1,0 +1,38 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/nora/projects/NeurOST/predict_ssh.py:123: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(model_weights_path)['model_state_dict']
+Using device: 
+cuda
+Using existing cache: sla_cache_2024-08-28_2024-10-08.h5, offset by 0 days
+Resuming prediction from dataset index 0 / 1848
+Running batch predictions:   0%|          | 0/37 [00:00<?, ?it/s]/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 33349 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 45509 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 46767 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 36645 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 43035 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 35733 instead
+  warnings.warn(
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/distributed/node.py:188: UserWarning: Port 8787 is already in use.
+Perhaps you already have a cluster running?
+Hosting the HTTP server on port 44155 instead
+  warnings.warn(
+Running batch predictions:   3%|▎         | 1/37 [00:39<23:57, 39.93s/it]Running batch predictions:   5%|▌         | 2/37 [00:41<10:01, 17.19s/it]Running batch predictions:   8%|▊         | 3/37 [00:42<05:34,  9.85s/it]Running batch predictions:  11%|█         | 4/37 [00:43<03:33,  6.47s/it]Running batch predictions:  14%|█▎        | 5/37 [00:45<02:31,  4.73s/it]Running batch predictions:  16%|█▌        | 6/37 [00:46<01:55,  3.71s/it]Running batch predictions:  19%|█▉        | 7/37 [00:48<01:33,  3.12s/it]Running batch predictions:  22%|██▏       | 8/37 [00:50<01:20,  2.76s/it]Running batch predictions:  24%|██▍       | 9/37 [01:22<05:26, 11.67s/it]Running batch predictions:  27%|██▋       | 10/37 [01:23<03:45,  8.34s/it]Running batch predictions:  30%|██▉       | 11/37 [01:24<02:38,  6.10s/it]Running batch predictions:  32%|███▏      | 12/37 [01:25<01:54,  4.60s/it]Running batch predictions:  35%|███▌      | 13/37 [01:26<01:26,  3.60s/it]Running batch predictions:  38%|███▊      | 14/37 [01:27<01:07,  2.93s/it]Running batch predictions:  41%|████      | 15/37 [01:29<00:55,  2.51s/it]Running batch predictions:  43%|████▎     | 16/37 [01:31<00:46,  2.23s/it]Running batch predictions:  46%|████▌     | 17/37 [01:56<03:06,  9.30s/it]Running batch predictions:  49%|████▊     | 18/37 [01:57<02:08,  6.76s/it]Running batch predictions:  51%|█████▏    | 19/37 [01:58<01:30,  5.03s/it]Running batch predictions:  54%|█████▍    | 20/37 [01:59<01:05,  3.86s/it]Running batch predictions:  57%|█████▋    | 21/37 [02:00<00:49,  3.06s/it]Running batch predictions:  59%|█████▉    | 22/37 [02:02<00:38,  2.56s/it]Running batch predictions:  62%|██████▏   | 23/37 [02:03<00:31,  2.24s/it]Running batch predictions:  65%|██████▍   | 24/37 [02:05<00:26,  2.03s/it]Running batch predictions:  68%|██████▊   | 25/37 [02:30<01:48,  9.02s/it]Running batch predictions:  70%|███████   | 26/37 [02:31<01:12,  6.59s/it]Running batch predictions:  73%|███████▎  | 27/37 [02:32<00:48,  4.89s/it]Running batch predictions:  76%|███████▌  | 28/37 [02:33<00:33,  3.72s/it]Running batch predictions:  78%|███████▊  | 29/37 [02:34<00:23,  2.96s/it]Running batch predictions:  81%|████████  | 30/37 [02:36<00:17,  2.47s/it]Running batch predictions:  84%|████████▍ | 31/37 [02:37<00:12,  2.15s/it]Running batch predictions:  86%|████████▋ | 32/37 [02:39<00:09,  1.98s/it]Running batch predictions:  89%|████████▉ | 33/37 [03:01<00:32,  8.07s/it]Running batch predictions:  92%|█████████▏| 34/37 [03:02<00:18,  6.05s/it]Running batch predictions:  95%|█████████▍| 35/37 [03:03<00:09,  4.52s/it]Running batch predictions:  97%|█████████▋| 36/37 [03:04<00:03,  3.48s/it]Running batch predictions: 100%|██████████| 37/37 [03:05<00:00,  2.76s/it]Running batch predictions: 100%|██████████| 37/37 [03:05<00:00,  5.02s/it]
+Inference complete! Un-merged patch predictions saved at: predictions/unmerged_zarrs/NeurOST_SSH-SST_Kuro_swon_s6lr_test_unmerged_preds_20240828_20241008.zarr, run map_merging script to create final gridded product.

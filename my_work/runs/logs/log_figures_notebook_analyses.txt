@@ -1,0 +1,12 @@
+<string>:45: RuntimeWarning: divide by zero encountered in divide
+<string>:28: RuntimeWarning: divide by zero encountered in divide
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_rmse_2024.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_psd_GS_2024.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_psd_Azo_2024.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_GS_20240323T0649.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_GS_20240412T0334.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_GS_20240916T1604.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_GS_20241229T1057.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/une_fauchee_sst_1j_30j.png
+enregistré : /home/nora/projects/NeurOST/my_work/notebooks/analyses/figures/psd_trois_configurations_2024.png
+CHAINE FINIE Thu Nov 26 11:10:35 AM CET 2026

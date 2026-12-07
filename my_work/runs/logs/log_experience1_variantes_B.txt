@@ -1,0 +1,20 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B lr 1e-4          graine 0 | meilleure val 11.98 cm au pas  700 (76 s)
+B lr 1e-4          graine 1 | meilleure val 12.00 cm au pas  500 (152 s)
+B lr 1e-4          graine 2 | meilleure val 11.99 cm au pas  200 (227 s)
+B lr 1e-5          graine 0 | meilleure val 12.03 cm au pas 2600 (302 s)
+B lr 1e-5          graine 1 | meilleure val 12.04 cm au pas 1900 (378 s)
+B lr 1e-5          graine 2 | meilleure val 12.01 cm au pas 1400 (454 s)
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+B batch 16         graine 0 | meilleure val 12.04 cm au pas  400 (377 s)
+B batch 16         graine 1 | meilleure val 12.03 cm au pas  400 (758 s)
+B batch 16         graine 2 | meilleure val 12.03 cm au pas  500 (1138 s)
+B sans dropout     graine 0 | meilleure val 12.04 cm au pas 1100 (1247 s)
+B sans dropout     graine 1 | meilleure val 12.02 cm au pas  500 (1360 s)
+B sans dropout     graine 2 | meilleure val 12.00 cm au pas  500 (1472 s)
+B traducteur gelé  graine 0 | meilleure val 12.28 cm au pas 2700 (1573 s)
+B traducteur gelé  graine 1 | meilleure val 12.29 cm au pas 1800 (1672 s)
+B traducteur gelé  graine 2 | meilleure val 12.25 cm au pas 2800 (1776 s)
+FINI

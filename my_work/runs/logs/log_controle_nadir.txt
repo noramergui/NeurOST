@@ -1,0 +1,11 @@
+18959 fichiers SWOT
+source_swon
+nrt       9928
+dt        8898
+NaN         77
+dt/nrt      56
+18874 fichiers comparés, 28933986 points
+fichiers 100 % identiques : 14976 ; écart max sur tout : 703.00 mm
+points nadir L3 sans swon : 129563 ; points swon sans L3 : 70240 ; valeur L3 seule : 0 ; valeur swon seule : 2
+cycle/trace différents : 0 fichiers ; Δt max 0.500 s ; distance max 21.80 km
+ssh_corr − swon : écart moyen -1.29 mm, écart type moyen 12.58 mm, max 1106.8 mm

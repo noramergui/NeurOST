@@ -1,0 +1,10 @@
+gel       tout entraîné (retenu)     graine 0 | avant 13.24  meilleure 12.04 cm (ép. 6)  ép. 30 12.54 cm  (51 s)
+gel       tout entraîné (retenu)     graine 1 | avant 13.24  meilleure 12.04 cm (ép. 4)  ép. 30 12.63 cm  (53 s)
+gel       tout entraîné (retenu)     graine 2 | avant 13.24  meilleure 12.02 cm (ép. 9)  ép. 30 12.65 cm  (47 s)
+gel       encodeur gelé              graine 0 | avant 13.24  meilleure 12.08 cm (ép. 8)  ép. 30 12.63 cm  (49 s)
+gel       encodeur gelé              graine 1 | avant 13.24  meilleure 12.04 cm (ép. 6)  ép. 30 12.61 cm  (44 s)
+gel       encodeur gelé              graine 2 | avant 13.24  meilleure 12.06 cm (ép. 8)  ép. 30 12.60 cm  (37 s)
+gel       traducteur gelé            graine 0 | avant 13.24  meilleure 12.21 cm (ép. 26)  ép. 30 12.21 cm  (40 s)
+gel       traducteur gelé            graine 1 | avant 13.24  meilleure 12.27 cm (ép. 15)  ép. 30 12.31 cm  (39 s)
+gel       traducteur gelé            graine 2 | avant 13.24  meilleure 12.21 cm (ép. 30)  ép. 30 12.21 cm  (38 s)
+FINI

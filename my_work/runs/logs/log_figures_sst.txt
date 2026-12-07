@@ -1,0 +1,6 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+écrit sst_courbes.png
+écrit sst_sorties.png
+écrit sst_donnees.png
+FIGURES SST FINIES Thu Nov 26 12:30:37 AM CET 2026

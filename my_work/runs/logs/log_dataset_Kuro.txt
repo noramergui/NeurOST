@@ -1,0 +1,15 @@
+774 passages, 1 feuilles, partition emprise (140.26, 151.54, 30.75, 39.65)
+0 / 774 passages -> 1 exemples
+100 / 774 passages -> 86 exemples
+200 / 774 passages -> 176 exemples
+300 / 774 passages -> 262 exemples
+400 / 774 passages -> 349 exemples
+500 / 774 passages -> 437 exemples
+600 / 774 passages -> 523 exemples
+700 / 774 passages -> 611 exemples
+FINI : 675 exemples, cible max 2124 points
+jeu
+test      93
+train    237
+trou     140
+val       48

@@ -1,0 +1,10 @@
+=== 1. passages Mon Nov 30 05:17:01 PM CET 2026
+    774 passages
+=== 2. exemples Mon Nov 30 05:19:18 PM CET 2026
+=== 3. SST Mon Nov 30 05:19:24 PM CET 2026
+=== 4. référence Mon Nov 30 05:19:47 PM CET 2026
+    période 20240110 : 42 cartes Mon Nov 30 05:23:22 PM CET 2026
+    période 20240828 : 84 cartes Mon Nov 30 05:27:12 PM CET 2026
+    période 20250416 : 126 cartes Mon Nov 30 05:30:52 PM CET 2026
+=== 5. évaluation Mon Nov 30 05:30:52 PM CET 2026
+FINI Mon Nov 30 05:31:06 PM CET 2026

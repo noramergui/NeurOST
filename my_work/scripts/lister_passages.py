@@ -6,7 +6,7 @@ import xarray as xr
 
 swot_dir = "/data1/data/obs/level3/SWOT/V-3"
 boite_gs = (-65, -55, 34, 42)
-fichier_sortie = "passages_GS.csv"
+fichier_sortie = "/home/nora/projects/NeurOST/my_work/donnees/passages_GS.csv"
 
 
 def infos_passage(fichier, boite):
@@ -76,5 +76,5 @@ for i, f in enumerate(fichiers):
         pd.DataFrame(liste).to_csv(fichier_sortie, index=False)
 
 passages = pd.DataFrame(liste)
-passages.to_csv(fichier_sortie, index=False)
+#passages.to_csv(fichier_sortie, index=False)
 print("FINI :", len(passages), "passages dans", fichier_sortie)

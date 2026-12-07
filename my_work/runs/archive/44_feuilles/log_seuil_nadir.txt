@@ -1,0 +1,21 @@
+val : 2765 ex., dont 2112 longues (>= 75 cases) et 653 courtes
+avant fine-tuning : {'longues': 10.66, 'courtes': 11.91, 'toutes': 10.79}
+seuil   1 (13650 ex., 742 passages) graine 0 | meilleur pas 2500 : longues 9.54  courtes 10.99  toutes 9.69 cm  (90 s)
+seuil   1 (13650 ex., 742 passages) graine 1 | meilleur pas 2000 : longues 9.60  courtes 11.05  toutes 9.75 cm  (83 s)
+seuil   1 (13650 ex., 742 passages) graine 2 | meilleur pas 2500 : longues 9.55  courtes 11.02  toutes 9.71 cm  (82 s)
+seuil  30 (12422 ex., 712 passages) graine 0 | meilleur pas 2000 : longues 9.56  courtes 11.04  toutes 9.71 cm  (89 s)
+seuil  30 (12422 ex., 712 passages) graine 1 | meilleur pas 2500 : longues 9.59  courtes 11.02  toutes 9.74 cm  (127 s)
+seuil  30 (12422 ex., 712 passages) graine 2 | meilleur pas 1500 : longues 9.58  courtes 11.04  toutes 9.73 cm  (132 s)
+seuil  60 (11080 ex., 711 passages) graine 0 | meilleur pas 2000 : longues 9.59  courtes 11.06  toutes 9.75 cm  (137 s)
+seuil  60 (11080 ex., 711 passages) graine 1 | meilleur pas 2500 : longues 9.56  courtes 11.05  toutes 9.71 cm  (133 s)
+seuil  60 (11080 ex., 711 passages) graine 2 | meilleur pas 2000 : longues 9.58  courtes 11.06  toutes 9.74 cm  (130 s)
+seuil  75 (10360 ex., 676 passages) graine 0 | meilleur pas 2500 : longues 9.56  courtes 11.08  toutes 9.72 cm  (129 s)
+seuil  75 (10360 ex., 676 passages) graine 1 | meilleur pas 2500 : longues 9.57  courtes 11.06  toutes 9.73 cm  (129 s)
+seuil  75 (10360 ex., 676 passages) graine 2 | meilleur pas 2500 : longues 9.57  courtes 11.05  toutes 9.72 cm  (130 s)
+seuil 105 ( 8602 ex., 656 passages) graine 0 | meilleur pas 2000 : longues 9.57  courtes 11.14  toutes 9.74 cm  (130 s)
+seuil 105 ( 8602 ex., 656 passages) graine 1 | meilleur pas 2000 : longues 9.57  courtes 11.12  toutes 9.73 cm  (130 s)
+seuil 105 ( 8602 ex., 656 passages) graine 2 | meilleur pas 2000 : longues 9.57  courtes 11.15  toutes 9.73 cm  (130 s)
+seuil 120 ( 7026 ex., 636 passages) graine 0 | meilleur pas 2500 : longues 9.56  courtes 11.14  toutes 9.73 cm  (128 s)
+seuil 120 ( 7026 ex., 636 passages) graine 1 | meilleur pas 2000 : longues 9.58  courtes 11.17  toutes 9.74 cm  (128 s)
+seuil 120 ( 7026 ex., 636 passages) graine 2 | meilleur pas 1500 : longues 9.58  courtes 11.21  toutes 9.75 cm  (128 s)
+FINI

@@ -1,0 +1,6 @@
+écrit hp_lr.png
+écrit hp_batch.png
+écrit hp_dropout.png
+écrit hp_gel.png
+écrit hp_batchnorm.png
+FIGURES HP FINIES Thu Nov 26 12:13:33 AM CET 2026

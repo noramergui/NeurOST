@@ -1,0 +1,21 @@
+/home/nora/miniconda3/envs/neurost_nora/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Using device: 
+cuda
+Creating new cache: input_data/sla_cache/sla_cache_2024-01-01_2024-12-31
+Number of days to load: 395
+SSH loading progress:   0%|          | 0/395 [00:00<?, ?it/s]SSH loading progress:   0%|          | 0/395 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/nora/projects/NeurOST/predict_ssh.py", line 86, in <module>
+    dataset = NeurOST_dataset(sst_zarr = args.sst_zarr_path,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nora/projects/NeurOST/src/dataloaders.py", line 102, in __init__
+    self.sla_hdf5_path, sla_t_offset, sla_t_length = create_sla_chunks(self.start_date, 
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nora/projects/NeurOST/src/interp_utils.py", line 256, in create_sla_chunks
+    dates, ssh_datasets = load_ssh_by_date_range(start_date - datetime.timedelta(days = n_t//2), end_date + datetime.timedelta(days = n_t//2), dir_name = cmems_dir)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nora/projects/NeurOST/src/interp_utils.py", line 184, in load_ssh_by_date_range
+    ssh_files = [f for f in ssh_files_total if datetime.date(int(f[-20:-16]), int(f[-16:-14]), int(f[-14:-12])) == dates[t]]
+                                                                              ^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '_2'

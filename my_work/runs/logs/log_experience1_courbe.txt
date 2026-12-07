@@ -1,0 +1,13 @@
+B  10% (95 passages, 161 ex.) graine 0 | val 12.14 test 11.84 cm (84 s)
+B  10% (95 passages, 161 ex.) graine 1 | val 12.05 test 11.80 cm (168 s)
+B  10% (95 passages, 161 ex.) graine 2 | val 12.03 test 11.70 cm (256 s)
+B  25% (236 passages, 394 ex.) graine 0 | val 12.10 test 11.87 cm (332 s)
+B  25% (236 passages, 394 ex.) graine 1 | val 12.01 test 11.71 cm (406 s)
+B  25% (236 passages, 394 ex.) graine 2 | val 11.98 test 11.73 cm (483 s)
+B  50% (473 passages, 795 ex.) graine 0 | val 12.05 test 11.64 cm (559 s)
+B  50% (473 passages, 795 ex.) graine 1 | val 12.03 test 11.88 cm (633 s)
+B  50% (473 passages, 795 ex.) graine 2 | val 12.01 test 11.70 cm (709 s)
+B 100% (946 passages, 1603 ex.) graine 0 | val 11.98 test 11.62 cm (785 s)
+B 100% (946 passages, 1603 ex.) graine 1 | val 12.02 test 11.75 cm (860 s)
+B 100% (946 passages, 1603 ex.) graine 2 | val 11.99 test 11.67 cm (930 s)
+FINI

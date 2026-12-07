@@ -1,0 +1,3 @@
+bande 200 km : 39.5 % des cases gardent la SST (exemple 0), 1603 entraînement, 52 val, 96 test
+départ {'val': np.float64(9.991654868041234), 'test': np.float64(9.822380763967178)}
+bande200_g0 | meilleure val 6.985 au pas 2800 | test 6.937 cm FINI

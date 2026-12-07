@@ -1,0 +1,32 @@
+{
+ "zone": "Kuro",
+ "n_exemples": 93,
+ "rmse_globale_cm": {
+  "NeurOST référence (swon + Sentinel-6, SSH + SST 30 j)": 4.860917984896009,
+  "NeurOST d'origine (SST 30 j, sans fine-tuning)": 12.309299685338939,
+  "SSH seule, single patch": 13.449701468945163,
+  "SSH seule, multi patch": 13.267158596307512,
+  "SST 1 j, single patch": 9.487887429078922,
+  "SST 1 j, multi patch": 9.037966656461187,
+  "SST 30 j, single patch": 8.740018815539962,
+  "SST 30 j, multi patch": 8.18799656330794,
+  "SST 30 j, single patch (graine 1)": 8.731812077725362,
+  "SST 30 j, multi patch (graine 1)": 8.249759776114383,
+  "SST 30 j, single patch (graine 2)": 8.68026845083085,
+  "SST 30 j, multi patch (graine 2)": 8.040766580922545
+ },
+ "rmse_moyenne_par_exemple_cm": {
+  "NeurOST référence (swon + Sentinel-6, SSH + SST 30 j)": 4.6137674851101895,
+  "NeurOST d'origine (SST 30 j, sans fine-tuning)": 11.151646614074707,
+  "SSH seule, single patch": 12.490865707397461,
+  "SSH seule, multi patch": 12.211928367614746,
+  "SST 1 j, single patch": 8.989119529724121,
+  "SST 1 j, multi patch": 8.448946952819824,
+  "SST 30 j, single patch": 8.225273132324219,
+  "SST 30 j, multi patch": 7.660562515258789,
+  "SST 30 j, single patch (graine 1)": 8.201764106750488,
+  "SST 30 j, multi patch (graine 1)": 7.714470863342285,
+  "SST 30 j, single patch (graine 2)": 8.172503471374512,
+  "SST 30 j, multi patch (graine 2)": 7.519961833953857
+ }
+}

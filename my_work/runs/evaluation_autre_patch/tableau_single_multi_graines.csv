@@ -1,0 +1,3 @@
+zone,jeu,RMSE (cm),score,λx (km)
+Gulf Stream,multi,"6,80 ± 0,02","0,754 ± 0,001","96,7 ± 0,3"
+Gulf Stream,single,"6,78 ± 0,02","0,755 ± 0,001","97,1 ± 0,5"

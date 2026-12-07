@@ -1,0 +1,40 @@
+SST donnée au réseau : tous
+train 10360 ex. (676 passages, 2590 pas par époque), val 2112 ex. (135 passages)
+RMSE val avant fine-tuning : 7.61 cm
+pas   250 (époque 0.10)  loss train 0.398  RMSE val 6.09 cm  (39 s)
+pas   500 (époque 0.19)  loss train 0.325  RMSE val 5.86 cm  (78 s)
+pas   750 (époque 0.29)  loss train 0.313  RMSE val 5.79 cm  (117 s)
+pas  1000 (époque 0.39)  loss train 0.296  RMSE val 5.73 cm  (156 s)
+pas  1250 (époque 0.48)  loss train 0.296  RMSE val 5.65 cm  (194 s)
+pas  1500 (époque 0.58)  loss train 0.282  RMSE val 5.62 cm  (233 s)
+pas  1750 (époque 0.68)  loss train 0.280  RMSE val 5.58 cm  (272 s)
+pas  2000 (époque 0.77)  loss train 0.258  RMSE val 5.59 cm  (311 s)
+pas  2250 (époque 0.87)  loss train 0.261  RMSE val 5.60 cm  (349 s)
+pas  2500 (époque 0.97)  loss train 0.259  RMSE val 5.55 cm  (384 s)
+pas  2750 (époque 1.06)  loss train 0.251  RMSE val 5.54 cm  (413 s)
+pas  3000 (époque 1.16)  loss train 0.242  RMSE val 5.52 cm  (442 s)
+pas  3250 (époque 1.25)  loss train 0.232  RMSE val 5.54 cm  (471 s)
+pas  3500 (époque 1.35)  loss train 0.238  RMSE val 5.54 cm  (499 s)
+pas  3750 (époque 1.45)  loss train 0.221  RMSE val 5.55 cm  (525 s)
+pas  4000 (époque 1.54)  loss train 0.229  RMSE val 5.51 cm  (541 s)
+pas  4250 (époque 1.64)  loss train 0.222  RMSE val 5.52 cm  (557 s)
+pas  4500 (époque 1.74)  loss train 0.215  RMSE val 5.50 cm  (573 s)
+pas  4750 (époque 1.83)  loss train 0.213  RMSE val 5.50 cm  (590 s)
+pas  5000 (époque 1.93)  loss train 0.214  RMSE val 5.50 cm  (606 s)
+pas  5250 (époque 2.03)  loss train 0.198  RMSE val 5.47 cm  (622 s)
+pas  5500 (époque 2.12)  loss train 0.194  RMSE val 5.49 cm  (638 s)
+pas  5750 (époque 2.22)  loss train 0.194  RMSE val 5.49 cm  (654 s)
+pas  6000 (époque 2.32)  loss train 0.194  RMSE val 5.49 cm  (670 s)
+pas  6250 (époque 2.41)  loss train 0.198  RMSE val 5.48 cm  (686 s)
+pas  6500 (époque 2.51)  loss train 0.202  RMSE val 5.46 cm  (701 s)
+pas  6750 (époque 2.61)  loss train 0.196  RMSE val 5.47 cm  (717 s)
+pas  7000 (époque 2.70)  loss train 0.187  RMSE val 5.49 cm  (733 s)
+pas  7250 (époque 2.80)  loss train 0.194  RMSE val 5.50 cm  (749 s)
+pas  7500 (époque 2.90)  loss train 0.190  RMSE val 5.45 cm  (765 s)
+pas  7750 (époque 2.99)  loss train 0.186  RMSE val 5.45 cm  (781 s)
+meilleur pas : 7750 (époque 2.99), RMSE val 5.45 cm (avant : 7.61 cm)
+TEST SSH seule, NeurOST d'origine             : 4048 ex. 10.22 cm | feuille 23 (96 ex.) 12.52 cm
+TEST SSH seule, fine-tuné 44 feuilles         : 4048 ex. 9.30 cm | feuille 23 (96 ex.) 11.79 cm
+TEST SSH + SST tous, NeurOST d'origine        : 4048 ex. 7.56 cm | feuille 23 (96 ex.) 9.28 cm
+TEST SSH + SST tous, fine-tuné                : 4048 ex. 5.42 cm | feuille 23 (96 ex.) 6.38 cm
+FINI

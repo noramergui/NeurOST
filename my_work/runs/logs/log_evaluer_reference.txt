@@ -1,0 +1,17 @@
+{
+ "n_exemples": 96,
+ "rmse_globale_cm": {
+  "NeurOST référence (swon + Sentinel-6, SSH + SST 30 j)": 4.387793404623787,
+  "SSH seule, fine-tuning single patch": 11.740124602082613,
+  "SSH seule, fine-tuning multi patch": 11.645713803760044,
+  "SSH + SST du jour, fine-tuning single patch": 8.19281122406631,
+  "SSH + SST du jour, fine-tuning multi patch": 8.564892300989047
+ },
+ "rmse_moyenne_par_exemple_cm": {
+  "NeurOST référence (swon + Sentinel-6, SSH + SST 30 j)": 4.250272525751051,
+  "SSH seule, fine-tuning single patch": 11.250782012939453,
+  "SSH seule, fine-tuning multi patch": 11.201367378234863,
+  "SSH + SST du jour, fine-tuning single patch": 7.936561584472656,
+  "SSH + SST du jour, fine-tuning multi patch": 8.311976432800293
+ }
+}

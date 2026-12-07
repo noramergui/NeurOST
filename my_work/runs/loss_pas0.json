@@ -1,0 +1,26 @@
+{
+ "ssh_A": {
+  "avec_dropout": 1.9256767908101358,
+  "sans_dropout": 1.803654918594966
+ },
+ "ssh_B": {
+  "avec_dropout": 1.050159168288,
+  "sans_dropout": 0.9974966252087952
+ },
+ "sst30_A": {
+  "avec_dropout": 0.8980099516255514,
+  "sans_dropout": 0.8158898732018849
+ },
+ "sst30_B": {
+  "avec_dropout": 0.530386458571415,
+  "sans_dropout": 0.49663153766396634
+ },
+ "sst15_A": {
+  "avec_dropout": 2.769829598053423,
+  "sans_dropout": 2.819989271580227
+ },
+ "sst15_B": {
+  "avec_dropout": 1.2125797424827727,
+  "sans_dropout": 1.2019586479871944
+ }
+}

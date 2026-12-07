@@ -57,6 +57,8 @@ parser.add_argument('--resume_idx', type=int, default=0, help='Index in the data
 
 #ajouté pour ne prendre que la trace du jour 
 parser.add_argument('--demi_fenetre', type=int, default=15, help="nombre de jours gardés de chaque côté du jour central (canal SSH)")
+#ajouté pour ne garder aussi que la SST du jour central (0 = jour 15 seul ; 15 = les 30 jours, comportement d'origine)
+parser.add_argument('--sst_demi_fenetre', type=int, default=15, help="nombre de jours de SST gardés de chaque côté du jour central (canal SST)")
 
 
 args = parser.parse_args()
@@ -201,6 +203,11 @@ with torch.no_grad():
         d = args.demi_fenetre
         input_data[:, 0:c-d, 0] = 0       # à compléter : quels indices de jours ?
         input_data[:, c+d+1:, 0] = 0       # à compléter
+        # même chose pour la SST (canal 1), si le modèle en a une
+        if not args.no_sst:
+            ds_ = args.sst_demi_fenetre
+            input_data[:, 0:c-ds_, 1] = 0
+            input_data[:, c+ds_+1:, 1] = 0
 
         #print("après :", (input_data[:, :, 0] != 0).sum(dim=(0, 2, 3)))
         #print("nombre d'échantillons dans le batch :", input_data.shape[0])
